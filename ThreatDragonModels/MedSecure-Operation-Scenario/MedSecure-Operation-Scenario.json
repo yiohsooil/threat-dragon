@@ -35,20 +35,30 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "3b4e831e-711f-4b4b-ada1-ce36a98ad0b9",
             "zIndex": -1,
+            "id": "3b4e831e-711f-4b4b-ada1-ce36a98ad0b9",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "신뢰 경계 1: 사용자 화면",
               "description": "",
               "isTrustBoundary": true,
-              "hasOpenThreats": false
+              "hasOpenThreats": false,
+              "containedElements": [
+                "895a38f5-ee0d-4719-a72b-09afa4c0ea45",
+                "8c4f2496-755d-43da-9049-e718e4b5fd18"
+              ],
+              "crossingFlows": [
+                "28ba3cc2-2da9-4b49-85dc-b29f70fe98a6",
+                "231d29e6-16c4-461a-a6ef-905f6e7ecadc",
+                "d2837ddd-40de-4294-ae6a-0e8f5abd9684",
+                "fcfebaf5-6f3e-4611-8b9c-da06410cf7ec"
+              ]
             }
           },
           {
             "position": {
-              "x": 560,
-              "y": 40
+              "x": 550,
+              "y": 30
             },
             "size": {
               "width": 520,
@@ -61,14 +71,26 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "1da87c7b-1dd3-45f3-9ee9-a6688712ea85",
             "zIndex": -1,
+            "id": "1da87c7b-1dd3-45f3-9ee9-a6688712ea85",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "신뢰 경계 2: 내부 시스템",
               "description": "",
               "isTrustBoundary": true,
-              "hasOpenThreats": false
+              "hasOpenThreats": false,
+              "containedElements": [
+                "816f4b1a-5f07-4d69-bc03-bc3e98f6245e",
+                "c01d6477-6c0f-4bd7-9cd6-215af8aa8668",
+                "da5eb3bd-642a-49ce-9a32-674d09d217e2",
+                "829bb0d2-9205-4522-9e39-c2924352b367",
+                "201a1b69-d474-4d0f-8c8e-287fa07fccf6",
+                "8134288f-4b69-4de6-9549-3a0759fe9ef4"
+              ],
+              "crossingFlows": [
+                "d2837ddd-40de-4294-ae6a-0e8f5abd9684",
+                "fcfebaf5-6f3e-4611-8b9c-da06410cf7ec"
+              ]
             }
           },
           {
@@ -799,12 +821,10 @@
                 "text": "환자 데이터베이스"
               },
               "topLine": {
-                "stroke": "#333333",
                 "strokeWidth": 1.5,
                 "strokeDasharray": null
               },
               "bottomLine": {
-                "stroke": "#333333",
                 "strokeWidth": 1.5,
                 "strokeDasharray": null
               }
@@ -924,12 +944,10 @@
                 "text": "분석 요청 큐"
               },
               "topLine": {
-                "stroke": "#333333",
                 "strokeWidth": 1.5,
                 "strokeDasharray": null
               },
               "bottomLine": {
-                "stroke": "#333333",
                 "strokeWidth": 1.5,
                 "strokeDasharray": null
               }
@@ -1049,12 +1067,10 @@
                 "text": "MRI 이미지 저장소"
               },
               "topLine": {
-                "stroke": "#333333",
                 "strokeWidth": 1.5,
                 "strokeDasharray": null
               },
               "bottomLine": {
-                "stroke": "#333333",
                 "strokeWidth": 1.5,
                 "strokeDasharray": null
               }
@@ -1174,12 +1190,10 @@
                 "text": "AI 분석 결과 저장소"
               },
               "topLine": {
-                "stroke": "#333333",
                 "strokeWidth": 1.5,
                 "strokeDasharray": null
               },
               "bottomLine": {
-                "stroke": "#333333",
                 "strokeWidth": 1.5,
                 "strokeDasharray": null
               }
@@ -1290,54 +1304,25 @@
             "attrs": {
               "line": {
                 "stroke": "#333333",
-                "strokeWidth": 1.5,
                 "targetMarker": {
                   "name": "block"
                 },
-                "strokeDasharray": null,
                 "sourceMarker": {
                   "name": "block"
-                }
+                },
+                "strokeDasharray": null
               }
             },
             "width": 200,
             "height": 100,
             "zIndex": 12,
-            "labels": [
-              {
-                "markup": [
-                  {
-                    "tagName": "ellipse",
-                    "selector": "labelBody"
-                  },
-                  {
-                    "tagName": "text",
-                    "selector": "labelText"
-                  }
-                ],
-                "attrs": {
-                  "labelText": {
-                    "text": "로그인·환자 등록·MRI 업로드",
-                    "textAnchor": "middle",
-                    "textVerticalAnchor": "middle"
-                  },
-                  "labelBody": {
-                    "ref": "labelText",
-                    "refRx": "50%",
-                    "refRy": "60%",
-                    "fill": "#fff",
-                    "strokeWidth": 0
-                  }
-                },
-                "position": 0.5
-              }
-            ],
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
               "name": "로그인·환자 등록·MRI 업로드",
               "description": "",
               "outOfScope": false,
+              "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
               "isBidirectional": true,
@@ -1345,69 +1330,51 @@
               "isPublicNetwork": true,
               "protocol": "HTTPS",
               "threats": [],
-              "isTrustBoundary": false
+              "trustBoundaryIds": [
+                "3b4e831e-711f-4b4b-ada1-ce36a98ad0b9"
+              ]
             },
+            "labels": [
+              "로그인·환자 등록·MRI 업로드"
+            ],
             "id": "28ba3cc2-2da9-4b49-85dc-b29f70fe98a6",
             "source": {
               "cell": "041333a0-9991-4fe9-81a4-e90f18371cfd"
             },
             "target": {
               "cell": "895a38f5-ee0d-4719-a72b-09afa4c0ea45"
-            }
+            },
+            "vertices": [
+              {
+                "x": 260,
+                "y": 100
+              }
+            ]
           },
           {
             "shape": "flow",
             "attrs": {
               "line": {
                 "stroke": "#333333",
-                "strokeWidth": 1.5,
                 "targetMarker": {
                   "name": "block"
                 },
-                "strokeDasharray": null,
                 "sourceMarker": {
                   "name": "block"
-                }
+                },
+                "strokeDasharray": null
               }
             },
             "width": 200,
             "height": 100,
             "zIndex": 13,
-            "labels": [
-              {
-                "markup": [
-                  {
-                    "tagName": "ellipse",
-                    "selector": "labelBody"
-                  },
-                  {
-                    "tagName": "text",
-                    "selector": "labelText"
-                  }
-                ],
-                "attrs": {
-                  "labelText": {
-                    "text": "로그인·목록·결과 조회",
-                    "textAnchor": "middle",
-                    "textVerticalAnchor": "middle"
-                  },
-                  "labelBody": {
-                    "ref": "labelText",
-                    "refRx": "50%",
-                    "refRy": "60%",
-                    "fill": "#fff",
-                    "strokeWidth": 0
-                  }
-                },
-                "position": 0.5
-              }
-            ],
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
               "name": "로그인·목록·결과 조회",
               "description": "",
               "outOfScope": false,
+              "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
               "isBidirectional": true,
@@ -1415,47 +1382,69 @@
               "isPublicNetwork": true,
               "protocol": "HTTPS",
               "threats": [],
-              "isTrustBoundary": false
+              "trustBoundaryIds": [
+                "3b4e831e-711f-4b4b-ada1-ce36a98ad0b9"
+              ]
             },
+            "labels": [
+              "로그인·목록·결과 조회"
+            ],
             "id": "231d29e6-16c4-461a-a6ef-905f6e7ecadc",
             "source": {
               "cell": "464723dd-57c1-4908-90d0-7dd629704c39"
             },
             "target": {
               "cell": "8c4f2496-755d-43da-9049-e718e4b5fd18"
-            }
+            },
+            "vertices": [
+              {
+                "x": 270,
+                "y": 440
+              }
+            ]
           },
           {
             "shape": "flow",
             "attrs": {
               "line": {
                 "stroke": "#333333",
-                "strokeWidth": 1.5,
                 "targetMarker": {
                   "name": "block"
                 },
-                "strokeDasharray": null,
                 "sourceMarker": {
                   "name": "block"
-                }
+                },
+                "strokeDasharray": null
               }
             },
             "width": 200,
             "height": 100,
             "zIndex": 14,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "환자 등록·분석 요청·이미지",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "HTTPS",
+              "threats": [],
+              "trustBoundaryIds": [
+                "3b4e831e-711f-4b4b-ada1-ce36a98ad0b9",
+                "1da87c7b-1dd3-45f3-9ee9-a6688712ea85"
+              ]
+            },
             "labels": [
               {
-                "markup": [
-                  {
-                    "tagName": "ellipse",
-                    "selector": "labelBody"
-                  },
-                  {
-                    "tagName": "text",
-                    "selector": "labelText"
-                  }
-                ],
                 "attrs": {
+                  "label": {
+                    "text": "Data Flow"
+                  },
                   "labelText": {
                     "text": "환자 등록·분석 요청·이미지",
                     "textAnchor": "middle",
@@ -1469,24 +1458,19 @@
                     "strokeWidth": 0
                   }
                 },
+                "markup": [
+                  {
+                    "tagName": "ellipse",
+                    "selector": "labelBody"
+                  },
+                  {
+                    "tagName": "text",
+                    "selector": "labelText"
+                  }
+                ],
                 "position": 0.5
               }
             ],
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "환자 등록·분석 요청·이미지",
-              "description": "",
-              "outOfScope": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": true,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "HTTPS",
-              "threats": [],
-              "isTrustBoundary": false
-            },
             "id": "d2837ddd-40de-4294-ae6a-0e8f5abd9684",
             "source": {
               "cell": "895a38f5-ee0d-4719-a72b-09afa4c0ea45"
@@ -1500,32 +1484,43 @@
             "attrs": {
               "line": {
                 "stroke": "#333333",
-                "strokeWidth": 1.5,
                 "targetMarker": {
                   "name": "block"
                 },
-                "strokeDasharray": null,
                 "sourceMarker": {
                   "name": "block"
-                }
+                },
+                "strokeDasharray": null
               }
             },
             "width": 200,
             "height": 100,
             "zIndex": 15,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "목록·이미지·결과 조회",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "HTTPS",
+              "threats": [],
+              "trustBoundaryIds": [
+                "3b4e831e-711f-4b4b-ada1-ce36a98ad0b9",
+                "1da87c7b-1dd3-45f3-9ee9-a6688712ea85"
+              ]
+            },
             "labels": [
               {
-                "markup": [
-                  {
-                    "tagName": "ellipse",
-                    "selector": "labelBody"
-                  },
-                  {
-                    "tagName": "text",
-                    "selector": "labelText"
-                  }
-                ],
                 "attrs": {
+                  "label": {
+                    "text": "Data Flow"
+                  },
                   "labelText": {
                     "text": "목록·이미지·결과 조회",
                     "textAnchor": "middle",
@@ -1539,24 +1534,19 @@
                     "strokeWidth": 0
                   }
                 },
+                "markup": [
+                  {
+                    "tagName": "ellipse",
+                    "selector": "labelBody"
+                  },
+                  {
+                    "tagName": "text",
+                    "selector": "labelText"
+                  }
+                ],
                 "position": 0.5
               }
             ],
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "목록·이미지·결과 조회",
-              "description": "",
-              "outOfScope": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": true,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "HTTPS",
-              "threats": [],
-              "isTrustBoundary": false
-            },
             "id": "fcfebaf5-6f3e-4611-8b9c-da06410cf7ec",
             "source": {
               "cell": "8c4f2496-755d-43da-9049-e718e4b5fd18"
@@ -1570,7 +1560,6 @@
             "attrs": {
               "line": {
                 "stroke": "#333333",
-                "strokeWidth": 1.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -1580,19 +1569,28 @@
             "width": 200,
             "height": 100,
             "zIndex": 16,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "환자 정보 저장",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
             "labels": [
               {
-                "markup": [
-                  {
-                    "tagName": "ellipse",
-                    "selector": "labelBody"
-                  },
-                  {
-                    "tagName": "text",
-                    "selector": "labelText"
-                  }
-                ],
                 "attrs": {
+                  "label": {
+                    "text": "Data Flow"
+                  },
                   "labelText": {
                     "text": "환자 정보 저장",
                     "textAnchor": "middle",
@@ -1606,52 +1604,6 @@
                     "strokeWidth": 0
                   }
                 },
-                "position": 0.5
-              }
-            ],
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "환자 정보 저장",
-              "description": "",
-              "outOfScope": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "isTrustBoundary": false
-            },
-            "id": "7ffb34bb-90ae-4965-8a48-c067bf6fd22b",
-            "source": {
-              "cell": "816f4b1a-5f07-4d69-bc03-bc3e98f6245e"
-            },
-            "target": {
-              "cell": "da5eb3bd-642a-49ce-9a32-674d09d217e2"
-            }
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
-                "targetMarker": {
-                  "name": "block"
-                },
-                "strokeDasharray": null,
-                "sourceMarker": {
-                  "name": "block"
-                }
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 17,
-            "labels": [
-              {
                 "markup": [
                   {
                     "tagName": "ellipse",
@@ -1662,7 +1614,66 @@
                     "selector": "labelText"
                   }
                 ],
+                "position": 0.5
+              }
+            ],
+            "id": "7ffb34bb-90ae-4965-8a48-c067bf6fd22b",
+            "source": {
+              "cell": "816f4b1a-5f07-4d69-bc03-bc3e98f6245e"
+            },
+            "target": {
+              "cell": "da5eb3bd-642a-49ce-9a32-674d09d217e2"
+            },
+            "vertices": [
+              {
+                "x": 810,
+                "y": 190
+              },
+              {
+                "x": 840,
+                "y": 170
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": "block"
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 17,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "분석 요청 등록·목록 조회",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
                 "attrs": {
+                  "label": {
+                    "text": "Data Flow"
+                  },
                   "labelText": {
                     "text": "분석 요청 등록·목록 조회",
                     "textAnchor": "middle",
@@ -1676,24 +1687,19 @@
                     "strokeWidth": 0
                   }
                 },
+                "markup": [
+                  {
+                    "tagName": "ellipse",
+                    "selector": "labelBody"
+                  },
+                  {
+                    "tagName": "text",
+                    "selector": "labelText"
+                  }
+                ],
                 "position": 0.5
               }
             ],
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "분석 요청 등록·목록 조회",
-              "description": "",
-              "outOfScope": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": true,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "isTrustBoundary": false
-            },
             "id": "1aa48103-f7b7-4247-b1a8-200aa01ac199",
             "source": {
               "cell": "816f4b1a-5f07-4d69-bc03-bc3e98f6245e"
@@ -1707,7 +1713,6 @@
             "attrs": {
               "line": {
                 "stroke": "#333333",
-                "strokeWidth": 1.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -1717,19 +1722,28 @@
             "width": 200,
             "height": 100,
             "zIndex": 18,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "MRI 이미지 저장",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
             "labels": [
               {
-                "markup": [
-                  {
-                    "tagName": "ellipse",
-                    "selector": "labelBody"
-                  },
-                  {
-                    "tagName": "text",
-                    "selector": "labelText"
-                  }
-                ],
                 "attrs": {
+                  "label": {
+                    "text": "Data Flow"
+                  },
                   "labelText": {
                     "text": "MRI 이미지 저장",
                     "textAnchor": "middle",
@@ -1743,24 +1757,19 @@
                     "strokeWidth": 0
                   }
                 },
+                "markup": [
+                  {
+                    "tagName": "ellipse",
+                    "selector": "labelBody"
+                  },
+                  {
+                    "tagName": "text",
+                    "selector": "labelText"
+                  }
+                ],
                 "position": 0.5
               }
             ],
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "MRI 이미지 저장",
-              "description": "",
-              "outOfScope": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "isTrustBoundary": false
-            },
             "id": "81615a6a-2e2e-41ea-83dc-a8bf2b76e3d3",
             "source": {
               "cell": "816f4b1a-5f07-4d69-bc03-bc3e98f6245e"
@@ -1774,7 +1783,6 @@
             "attrs": {
               "line": {
                 "stroke": "#333333",
-                "strokeWidth": 1.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -1784,19 +1792,28 @@
             "width": 200,
             "height": 100,
             "zIndex": 19,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "분석 지시",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
             "labels": [
               {
-                "markup": [
-                  {
-                    "tagName": "ellipse",
-                    "selector": "labelBody"
-                  },
-                  {
-                    "tagName": "text",
-                    "selector": "labelText"
-                  }
-                ],
                 "attrs": {
+                  "label": {
+                    "text": "Data Flow"
+                  },
                   "labelText": {
                     "text": "분석 지시",
                     "textAnchor": "middle",
@@ -1810,24 +1827,19 @@
                     "strokeWidth": 0
                   }
                 },
+                "markup": [
+                  {
+                    "tagName": "ellipse",
+                    "selector": "labelBody"
+                  },
+                  {
+                    "tagName": "text",
+                    "selector": "labelText"
+                  }
+                ],
                 "position": 0.5
               }
             ],
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "분석 지시",
-              "description": "",
-              "outOfScope": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "isTrustBoundary": false
-            },
             "id": "0c9a7cb0-134f-4e5b-8be0-8522a0585449",
             "source": {
               "cell": "816f4b1a-5f07-4d69-bc03-bc3e98f6245e"
@@ -1841,7 +1853,6 @@
             "attrs": {
               "line": {
                 "stroke": "#333333",
-                "strokeWidth": 1.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -1851,19 +1862,28 @@
             "width": 200,
             "height": 100,
             "zIndex": 20,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "이미지 불러오기",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
             "labels": [
               {
-                "markup": [
-                  {
-                    "tagName": "ellipse",
-                    "selector": "labelBody"
-                  },
-                  {
-                    "tagName": "text",
-                    "selector": "labelText"
-                  }
-                ],
                 "attrs": {
+                  "label": {
+                    "text": "Data Flow"
+                  },
                   "labelText": {
                     "text": "이미지 불러오기",
                     "textAnchor": "middle",
@@ -1877,24 +1897,19 @@
                     "strokeWidth": 0
                   }
                 },
+                "markup": [
+                  {
+                    "tagName": "ellipse",
+                    "selector": "labelBody"
+                  },
+                  {
+                    "tagName": "text",
+                    "selector": "labelText"
+                  }
+                ],
                 "position": 0.5
               }
             ],
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "이미지 불러오기",
-              "description": "",
-              "outOfScope": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "isTrustBoundary": false
-            },
             "id": "6a677930-6abc-4a99-8516-860f71e80fb6",
             "source": {
               "cell": "201a1b69-d474-4d0f-8c8e-287fa07fccf6"
@@ -1908,7 +1923,6 @@
             "attrs": {
               "line": {
                 "stroke": "#333333",
-                "strokeWidth": 1.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -1918,19 +1932,28 @@
             "width": 200,
             "height": 100,
             "zIndex": 21,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "분석 결과 기록",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
             "labels": [
               {
-                "markup": [
-                  {
-                    "tagName": "ellipse",
-                    "selector": "labelBody"
-                  },
-                  {
-                    "tagName": "text",
-                    "selector": "labelText"
-                  }
-                ],
                 "attrs": {
+                  "label": {
+                    "text": "Data Flow"
+                  },
                   "labelText": {
                     "text": "분석 결과 기록",
                     "textAnchor": "middle",
@@ -1944,24 +1967,19 @@
                     "strokeWidth": 0
                   }
                 },
+                "markup": [
+                  {
+                    "tagName": "ellipse",
+                    "selector": "labelBody"
+                  },
+                  {
+                    "tagName": "text",
+                    "selector": "labelText"
+                  }
+                ],
                 "position": 0.5
               }
             ],
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "분석 결과 기록",
-              "description": "",
-              "outOfScope": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "isTrustBoundary": false
-            },
             "id": "bc16345f-fb0b-4467-9c10-1af85bd89f35",
             "source": {
               "cell": "c01d6477-6c0f-4bd7-9cd6-215af8aa8668"
@@ -1975,7 +1993,6 @@
             "attrs": {
               "line": {
                 "stroke": "#333333",
-                "strokeWidth": 1.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -1985,19 +2002,28 @@
             "width": 200,
             "height": 100,
             "zIndex": 22,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "리포트 조회",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
             "labels": [
               {
-                "markup": [
-                  {
-                    "tagName": "ellipse",
-                    "selector": "labelBody"
-                  },
-                  {
-                    "tagName": "text",
-                    "selector": "labelText"
-                  }
-                ],
                 "attrs": {
+                  "label": {
+                    "text": "Data Flow"
+                  },
                   "labelText": {
                     "text": "리포트 조회",
                     "textAnchor": "middle",
@@ -2011,24 +2037,19 @@
                     "strokeWidth": 0
                   }
                 },
+                "markup": [
+                  {
+                    "tagName": "ellipse",
+                    "selector": "labelBody"
+                  },
+                  {
+                    "tagName": "text",
+                    "selector": "labelText"
+                  }
+                ],
                 "position": 0.5
               }
             ],
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "리포트 조회",
-              "description": "",
-              "outOfScope": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "isTrustBoundary": false
-            },
             "id": "d8254f7c-6732-4280-93ae-8d48cd1368d5",
             "source": {
               "cell": "8134288f-4b69-4de6-9549-3a0759fe9ef4"
